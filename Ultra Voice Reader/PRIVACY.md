@@ -1,8 +1,8 @@
 # Ultra Voice Reader — Privacy Policy
 
 **Publisher:** Computation Corporation  
-**Last updated:** 26 October 2026  
-**Applies to:** Ultra Voice Reader Chrome extension, including the v1.8.46 release candidate. Features described for v1.8.46 may not yet be available in the version currently published on the Chrome Web Store.
+**Last updated:** 13 December 2026  
+**Applies to:** Ultra Voice Reader Chrome extension, including published v1.8.46 and the proposed v1.8.48 update.
 
 Ultra Voice Reader reads text aloud at the user's request. It does not require an account, and Computation Corporation does not operate a service to collect or store the passages you read.
 
@@ -13,7 +13,7 @@ Ultra Voice Reader reads text aloud at the user's request. It does not require a
 - **Clipboard text:** The extension reads your clipboard when you click **Read clipboard** or use an assigned clipboard keyboard shortcut; it does not continuously monitor your clipboard.
 - **Reading List and preferences:** Extracted or copied passages, bookmarks and reading progress, pinned entries, limited reading history and user settings are stored in Chrome's extension-local storage on your device. You can remove readings inside the extension, and Chrome normally removes the extension's local storage on uninstall.
 - **Highlighting:** Word and passage highlights use local page text ranges and browser highlighting mechanisms. The extension does not transmit these highlights to a publisher-operated server.
-- **Playback and media controls:** Narration uses Chrome text-to-speech (TTS). In the v1.8.46 candidate, the extension may create a temporary offscreen document with a near-silent HTML audio player and Media Session controls so compatible headset buttons can pause or resume narration. The player is not a recording tool and is stopped during narration teardown; Chrome or a headset may not always deliver every media-key event. The extension does not record your microphone or audio output.
+- **Playback and media controls:** Narration uses Chrome text-to-speech (TTS). In v1.8.46 and later, the extension may create a temporary offscreen document with a near-silent HTML audio player and Media Session controls so compatible headset buttons can pause or resume narration. The player is not a recording tool and is stopped during narration teardown; Chrome or a headset may not always deliver every media-key event. The extension does not record your microphone or audio output.
 
 ## Speech voice providers
 
@@ -21,7 +21,7 @@ Speech is performed through the voices offered by Chrome and your operating syst
 
 ## Fairpeers promotion and advertising
 
-Ultra Voice Reader is offered as a free, advertising-supported reader in its current v1.8.46 release candidate. Earlier releases included a first-party **Fairpeers** promotion and may have differed in when third-party advertising was enabled.
+Ultra Voice Reader is offered as a free, advertising-supported reader in its published v1.8.46 and proposed v1.8.48 update. Earlier releases included a first-party **Fairpeers** promotion and may have differed in when third-party advertising was enabled.
 
 **Agreement before advertising:** When an installation has not accepted the current `ad-supported-2026-10` service agreement, the extension shows an agreement in the popup and blocks its reading features until the user accepts. This is one combined agreement for the advertising-supported service; the current implementation does not provide a separate optional third-party advertising switch. The acceptance is stored locally using `welcomeAgreementVersion`, `welcomeAccepted`, and `sponsoredAdsConsent`. Until the required agreement is accepted, the extension does not initialize the PlayaYield advertising SDK or initiate its ad requests. Users who do not wish to accept may stop using or uninstall the extension.
 
@@ -41,13 +41,13 @@ Ultra Voice Reader requests `storage` (save readings, bookmarks, settings and hi
 
 ## Local data retention and controls
 
-Reading passages, progress bookmarks and preferences are saved in Chrome extension-local storage. Saved reading content remains there until the user removes it, clears eligible Reading List entries, or uninstalls the extension. When completion history is enabled, up to five unpinned completed items are retained; pinned items are retained separately until removed. Computation Corporation does not operate a central service that collects this extension's reading passages. Voices available through Chrome may process text according to their separate provider policies.
+Reading passages, progress bookmarks and preferences are saved in Chrome extension-local storage. Saved reading content remains there until the user removes it, clears eligible Reading List entries, or uninstalls the extension. When completion history is enabled, five recent unpinned completed items are retained, plus completed readings queued above the active reading in v1.8.47 and later. Pinned items are retained until explicitly removed. Clear completed removes unpinned completed readings without deleting pending or pinned items. Computation Corporation does not operate a central service that collects this extension's reading passages. Voices available through Chrome may process text according to their separate provider policies.
 
 ## Chrome Web Store Limited Use and public availability
 
 Ultra Voice Reader uses webpage, clipboard, and document text requested by the user for reading, highlighting, and related local reading-list functions. Computation Corporation does not sell extracted reading text, use that text to target personalized advertisements, or run a publisher-operated service to collect users' saved reading passages. Some system or Chrome voice providers may independently process the text supplied for narration, as described above.
 
-The existing Ultra Voice Reader release **passed Chrome Web Store publication review** and is publicly listed. On October 26, 2026, the publisher also observed a genuine third-party sponsored advertisement in the extension and PlayaYield impression/click activity. **Public publication and operational live advertising are confirmed. No specific advertising-policy violation has been identified from the evidence reviewed.** The advertising integration operates under the disclosed ad-supported-service agreement. The separate v1.8.46 candidate requires its own update review. The publisher maintains accurate disclosures and addresses any concrete policy issue or reviewer feedback if one arises; publication is not a blanket certification of every independent third-party practice.
+The existing Ultra Voice Reader release **passed Chrome Web Store publication review** and is publicly listed. On October 26, 2026, the publisher also observed a genuine third-party sponsored advertisement in the extension and PlayaYield impression/click activity. **Public publication and operational live advertising are confirmed. No specific advertising-policy violation has been identified from the evidence reviewed.** The advertising integration operates under the disclosed ad-supported-service agreement. The published v1.8.46 package was confirmed in the dashboard on 13 December 2026; v1.8.48 is a separate update requiring review. The publisher maintains accurate disclosures and addresses any concrete policy issue or reviewer feedback if one arises; publication is not a blanket certification of every independent third-party practice.
 
 ## Reading opened documents
 
